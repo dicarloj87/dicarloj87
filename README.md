@@ -22,7 +22,7 @@ My technical program portfolio documents my independent software projects, inclu
 - Aviation Weather Application
 - Professional Portfolio Website
 
-[View My Technical Program Portfolio](https://github.com/YOUR-USERNAME/technical-program-portfolio)
+[View My Technical Program Portfolio](https://github.com/dicarloj87/technical-program-portfolio)
 
 ## Professional Links
 
